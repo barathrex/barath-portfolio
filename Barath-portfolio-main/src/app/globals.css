@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #0a0a0a;
+  --color-foreground: #e5e5e5;
+  --font-sans: var(--font-outfit);
+  --font-mono: var(--font-outfit); /* Setting mono to Outfit as well per user request */
+  --color-gold: #FFEA00;
+  --color-gold-light: #FFF176;
+}
+
+body {
+  background: #0a0a0a;
+  color: #e5e5e5;
+}
+
+/* ── Fade edges mask ── */
+.fade-edges {
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 50%, black 40%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 50%, black 40%, transparent 100%);
+}
